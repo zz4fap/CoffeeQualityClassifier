@@ -1,4 +1,4 @@
-# CoffeeClass v2.0.6
+# Coffee Quality Classifier
 
 CoffeeClass is an Android research app for classifying coffee beans from camera images. Version **2.0.6 (build 209)** includes Baseline and optional Enhanced inference, per-camera calibration profiles, quality diagnostics, JSON history export, and native Android Camera2 acquisition telemetry.
 
