@@ -1,0 +1,3 @@
+ec1422220933480da0e031c952dde6ddfc1a9bb7bdcb32c69e6e03e6b0cbdbac  CoffeeClass-v2.0.6.apk
+57ff927d909c50992fddb801f222030d5e93142d5fa02188ac50f35f61c0be46  Manual-CoffeeClass-v2.0.6.pdf
+1692d2f8a796eb3d2cfd46e2bc6b8d42943587d7e3346afda2ae5911ce9dc283  Guia-de-Testes-CoffeeClass-v2.0.6.pdf

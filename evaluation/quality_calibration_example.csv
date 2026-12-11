@@ -1,0 +1,3 @@
+sample_id,device_id,split,quality_ok,mean_y,dark_fraction,bright_fraction,channel_clip_fraction,saturation_clip_fraction,laplacian_variance
+sample0001,Android11,calibration,1,129.2,0.01,0.01,0.02,0.01,180.0
+sample0002,Android11,validation,0,30.2,0.80,0.00,0.80,0.00,5.0

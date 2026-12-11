@@ -1,0 +1,19 @@
+{
+  "schema": "coffee_quality_policy_v1",
+  "validated": false,
+  "calibration_source": "unvalidated_engineering_initial_values",
+  "thresholds": {
+    "min_mean_y": 45.0,
+    "max_mean_y": 215.0,
+    "max_dark_fraction": 0.20,
+    "max_bright_fraction": 0.20,
+    "max_channel_clip_fraction": 0.20,
+    "max_saturation_clip_fraction": 0.20,
+    "min_laplacian_variance": 15.0
+  },
+  "validation": {
+    "id": "",
+    "independent_sample_count": 0,
+    "note": "Observational only until thresholds are calibrated and externally validated on labeled camera-quality samples."
+  }
+}

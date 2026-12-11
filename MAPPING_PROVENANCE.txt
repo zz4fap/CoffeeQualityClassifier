@@ -1,0 +1,11 @@
+Class-index mapping supplied by the author in the conversation on 2026-11-18.
+Original training run reported: /content/yolo_fold_5.
+0 Duro
+1 Mole
+2 RioZona
+3 Riado
+4 Rio
+The TFLite export metadata contains only numeric labels; this semantic order
+is author-supplied and has not been independently validated against best.pt
+or a labeled image from each category. Such validation is mandatory before
+using its accuracy in a scientific manuscript.

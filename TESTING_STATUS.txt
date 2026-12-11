@@ -1,0 +1,22 @@
+CoffeeClass v2.0.6 (build 209)
+
+- Source audit and Flutter analysis passed. All 34 Flutter and 13 Python
+  tests passed.
+- Three native JUnit regression tests passed via :app:testReleaseUnitTest.
+  These run old deadlines after a completed request or a released session
+  and verify the deadline for a genuinely pending request fires once.
+- Verified the signed APK against the v2.0.5 signer and the source model,
+  class order and quality policy. Package com.example.coffe_class_research_v2,
+  minimum API 24. ABIs: arm64-v8a, armeabi-v7a and x86_64.
+- Android 14 emulator: updated in place from v2.0.5 and verified the
+  existing 21 history entries and calibration store were preserved. A
+  normal acquisition completed its three photos. JPEGs matched sensor
+  timestamps, and per-shot completion took 372, 345 and 293 ms. The
+  ColorChecker validation flow completed a second three-photo acquisition
+  on the virtual camera and produced scores for its three profiles.
+  Timeout isolation was tested deterministically in the native unit tests.
+
+APK SHA-256:
+ec1422220933480da0e031c952dde6ddfc1a9bb7bdcb32c69e6e03e6b0cbdbac
+
+Physical phone testing was outside this run.
